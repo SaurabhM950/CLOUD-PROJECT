@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 660" width="1120" height="660" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1120" height="660" fill="url(#bg)"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1120" height="86" fill="url(#hdr)"/>
+  <text x="40" y="38" fill="#ffffff" font-size="24" font-weight="800">CampusDrive — Cloud Architecture Diagram</text>
+  <text x="40" y="64" fill="#94a3b8" font-size="13" font-weight="500">Multi-Tenant SaaS File Vault · Cloud Hackathon 2026 (Problem 3) · Zero Local Disk · 100% Free-Tier PaaS &amp; DBaaS</text>
+  <rect x="880" y="24" width="200" height="36" rx="18" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+  <text x="980" y="47" fill="#e0e7ff" font-size="12" font-weight="700" text-anchor="middle">15 MB · 10m TTL · 3 Versions</text>
+
+  <!-- Client Column -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="135" width="200" height="150" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="40" y="135" width="200" height="36" rx="16" fill="#0f172a"/>
+    <rect x="40" y="155" width="200" height="16" fill="#0f172a"/>
+    <text x="140" y="159" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">ABES Club / Dept Users</text>
+    <text x="140" y="198" fill="#1e293b" font-size="12" font-weight="600" text-anchor="middle">Browser Clients</text>
+    <text x="140" y="220" fill="#475569" font-size="11" text-anchor="middle">Tenant A (Owner &amp; Members)</text>
+    <text x="140" y="238" fill="#475569" font-size="11" text-anchor="middle">Tenant B (Owner &amp; Members)</text>
+    <rect x="64" y="252" width="152" height="22" rx="6" fill="#fef3c7"/>
+    <text x="140" y="267" fill="#92400e" font-size="10.5" font-weight="600" text-anchor="middle">Guest Share Link (No Auth)</text>
+  </g>
+
+  <!-- Frontend Vercel -->
+  <g filter="url(#shadow)">
+    <rect x="300" y="135" width="220" height="150" rx="16" fill="#ffffff" stroke="#6366f1" stroke-width="2"/>
+    <rect x="300" y="135" width="220" height="36" rx="16" fill="#4f46e5"/>
+    <rect x="300" y="155" width="220" height="16" fill="#4f46e5"/>
+    <text x="410" y="159" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">Frontend · Vercel (PaaS)</text>
+    <text x="410" y="196" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle">React 18 + Vite + Tailwind</text>
+    <text x="410" y="218" fill="#475569" font-size="11" text-anchor="middle">• Quota Meter &amp; Usage Chart</text>
+    <text x="410" y="235" fill="#475569" font-size="11" text-anchor="middle">• PDF / Image Inline Preview</text>
+    <text x="410" y="252" fill="#475569" font-size="11" text-anchor="middle">• Versions, Share &amp; Activity UI</text>
+    <text x="410" y="272" fill="#4f46e5" font-size="10" font-weight="600" text-anchor="middle">Free Hobby Plan · Global Edge CDN</text>
+  </g>
+
+  <!-- Backend Render -->
+  <g filter="url(#shadow)">
+    <rect x="300" y="340" width="440" height="250" rx="16" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+    <rect x="300" y="340" width="440" height="40" rx="16" fill="#0f172a"/>
+    <rect x="300" y="362" width="440" height="18" fill="#0f172a"/>
+    <text x="520" y="365" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">Stateless Backend API · Render Free Web Service (PaaS)</text>
+    <text x="520" y="401" fill="#0f172a" font-size="12.5" font-weight="700" text-anchor="middle">Node.js + Express REST API  (Zero Local Disk · memoryStorage only)</text>
+
+    <!-- Internal Boxes -->
+    <rect x="320" y="418" width="190" height="68" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="415" y="438" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">Auth &amp; Tenant Isolation</text>
+    <text x="415" y="456" fill="#475569" font-size="10.5" text-anchor="middle">Stateless JWT · Role RBAC</text>
+    <text x="415" y="472" fill="#475569" font-size="10.5" text-anchor="middle">Strict WHERE tenant_id = $1</text>
+
+    <rect x="530" y="418" width="190" height="68" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="625" y="438" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">Upload &amp; Policy Engine</text>
+    <text x="625" y="456" fill="#475569" font-size="10.5" text-anchor="middle">Magic Bytes · SHA-256 Dedup</text>
+    <text x="625" y="472" fill="#475569" font-size="10.5" text-anchor="middle">Quota Check · Keep Latest 3</text>
+
+    <rect x="320" y="498" width="190" height="68" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+    <text x="415" y="518" fill="#312e81" font-size="11.5" font-weight="700" text-anchor="middle">systemConfig.js</text>
+    <text x="415" y="536" fill="#4338ca" font-size="10.5" text-anchor="middle">15 MB · 10m TTL · 3 Versions</text>
+    <text x="415" y="552" fill="#4338ca" font-size="10.5" text-anchor="middle">PDF, PNG, JPG, DOCX</text>
+
+    <rect x="530" y="498" width="190" height="68" rx="10" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <text x="625" y="518" fill="#065f46" font-size="11.5" font-weight="700" text-anchor="middle">Key Endpoints</text>
+    <text x="625" y="536" fill="#047857" font-size="10" text-anchor="middle">/health · /api/files · /s/:token</text>
+    <text x="625" y="552" fill="#047857" font-size="10" text-anchor="middle">/api/tenants/:id/usage · /activity</text>
+  </g>
+
+  <!-- Evaluator Box -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="410" width="200" height="105" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="40" y="410" width="200" height="32" rx="16" fill="#334155"/>
+    <rect x="40" y="426" width="200" height="16" fill="#334155"/>
+    <text x="140" y="431" fill="#f8fafc" font-size="12" font-weight="700" text-anchor="middle">Hackathon Evaluator</text>
+    <text x="140" y="464" fill="#1e293b" font-size="11" font-weight="600" text-anchor="middle">GET /health Check</text>
+    <text x="140" y="483" fill="#64748b" font-size="10" text-anchor="middle">Verifies roll_no, problem: 3,</text>
+    <text x="140" y="498" fill="#64748b" font-size="10" text-anchor="middle">&amp; git commit SHA</text>
+  </g>
+
+  <!-- Right Column: Cloud Data & Object Storage & AI -->
+  <!-- Supabase Postgres -->
+  <g filter="url(#shadow)">
+    <rect x="815" y="135" width="265" height="160" rx="16" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+    <rect x="815" y="135" width="265" height="36" rx="16" fill="#059669"/>
+    <rect x="815" y="155" width="265" height="16" fill="#059669"/>
+    <text x="947" y="159" fill="#ffffff" font-size="12.5" font-weight="700" text-anchor="middle">PostgreSQL · Supabase Free (PaaS)</text>
+    <text x="947" y="194" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">Relational Metadata &amp; Audit</text>
+    <text x="947" y="216" fill="#475569" font-size="10.5" text-anchor="middle">• tenants, users (owner/member)</text>
+    <text x="947" y="233" fill="#475569" font-size="10.5" text-anchor="middle">• blobs (SHA-256 registry)</text>
+    <text x="947" y="250" fill="#475569" font-size="10.5" text-anchor="middle">• files, file_versions (max 3)</text>
+    <text x="947" y="267" fill="#475569" font-size="10.5" text-anchor="middle">• share_links, activity_logs, snapshots</text>
+    <text x="947" y="285" fill="#059669" font-size="10" font-weight="600" text-anchor="middle">500 MB Free Tier · Managed SQL</text>
+  </g>
+
+  <!-- Supabase Object Storage -->
+  <g filter="url(#shadow)">
+    <rect x="815" y="325" width="265" height="140" rx="16" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect x="815" y="325" width="265" height="36" rx="16" fill="#0284c7"/>
+    <rect x="815" y="345" width="265" height="16" fill="#0284c7"/>
+    <text x="947" y="349" fill="#ffffff" font-size="12.5" font-weight="700" text-anchor="middle">Object Storage · Supabase (PaaS)</text>
+    <text x="947" y="384" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">Private Bucket (Content-Addressed)</text>
+    <text x="947" y="405" fill="#475569" font-size="10.5" text-anchor="middle">Key: blobs/&lt;sha256&gt;.&lt;ext&gt;</text>
+    <text x="947" y="422" fill="#475569" font-size="10.5" text-anchor="middle">Never exposed publicly; streamed</text>
+    <text x="947" y="438" fill="#475569" font-size="10.5" text-anchor="middle">only after tenant/token checks</text>
+    <text x="947" y="454" fill="#0284c7" font-size="10" font-weight="600" text-anchor="middle">1 GB Free Tier · Cloudinary Optional</text>
+  </g>
+
+  <!-- Optional AI Bonus -->
+  <g filter="url(#shadow)">
+    <rect x="815" y="495" width="265" height="95" rx="16" fill="#ffffff" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="947" y="523" fill="#6b21a8" font-size="12" font-weight="700" text-anchor="middle">Optional AI Bonus · Hugging Face</text>
+    <text x="947" y="544" fill="#475569" font-size="10.5" text-anchor="middle">Free Inference API (no card)</text>
+    <text x="947" y="561" fill="#475569" font-size="10.5" text-anchor="middle">PDF summary &amp; auto-tags</text>
+    <text x="947" y="578" fill="#7e22ce" font-size="10" font-weight="600" text-anchor="middle">Local extractive fallback included</text>
+  </g>
+
+  <!-- Connectors -->
+  <!-- Users -> Vercel -->
+  <line x1="240" y1="205" x2="298" y2="205" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <text x="269" y="196" fill="#4f46e5" font-size="10" font-weight="600" text-anchor="middle">HTTPS</text>
+
+  <!-- Users -> Backend (Share link /s/:token) -->
+  <path d="M 190 285 L 190 385 L 298 385" fill="none" stroke="#475569" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="242" y="376" fill="#475569" font-size="9.5" font-weight="600" text-anchor="middle">GET /s/:token</text>
+
+  <!-- Evaluator -> Backend -->
+  <line x1="240" y1="462" x2="298" y2="462" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="269" y="453" fill="#334155" font-size="9.5" font-weight="600" text-anchor="middle">/health</text>
+
+  <!-- Vercel -> Backend -->
+  <line x1="410" y1="285" x2="410" y2="338" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <text x="458" y="317" fill="#4f46e5" font-size="10" font-weight="600" text-anchor="middle">REST + JWT</text>
+
+  <!-- Backend -> Postgres -->
+  <path d="M 740 390 L 778 390 L 778 215 L 813 215" fill="none" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <text x="778" y="195" fill="#059669" font-size="9.5" font-weight="700" text-anchor="middle">SQL / SSL</text>
+
+  <!-- Backend -> Storage -->
+  <line x1="740" y1="425" x2="813" y2="425" stroke="#0284c7" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <text x="776" y="416" fill="#0284c7" font-size="9.5" font-weight="700" text-anchor="middle">HTTPS API</text>
+
+  <!-- Backend -> AI -->
+  <line x1="740" y1="542" x2="813" y2="542" stroke="#9333ea" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="776" y="533" fill="#7e22ce" font-size="9.5" font-weight="600" text-anchor="middle">PDF text</text>
+
+  <!-- Footer -->
+  <text x="560" y="632" fill="#64748b" font-size="11.5" text-anchor="middle">GitHub Public Repo (Source Control)  →  Auto-Deploy on Vercel (UI) &amp; Render (API)  ·  Zero secrets in code (.env only)</text>
+</svg>
