@@ -73,7 +73,7 @@ export function AuthPage() {
 
   const tabs = [
     { id: 'login', label: 'Sign In' },
-    { id: 'signup', label: 'Create Club' },
+    { id: 'signup', label: 'Sign Up' },
     { id: 'join', label: 'Join Invite' },
   ];
 
