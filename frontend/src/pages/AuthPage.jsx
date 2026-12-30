@@ -101,13 +101,13 @@ export function AuthPage() {
           </div>
 
           <div className="mt-10 lg:mt-14 space-y-5">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/20 border border-indigo-400/30 px-3 py-1 text-xs font-medium text-indigo-200">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 px-3 py-1 text-xs font-medium text-emerald-200">
               <Sparkles className="w-3.5 h-3.5" />
-              Cloud Hackathon 2026 · Problem 3
+              Enterprise-Grade Cloud Storage
             </div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight">
-              One cloud vault.<br />
-              Private space for every ABES club.
+            <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight bg-gradient-to-r from-white via-sky-100 to-indigo-200 bg-clip-text text-transparent">
+              Your team’s private<br />
+              cloud file vault.
             </h2>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-md">
               Isolated workspaces backed by real cloud object storage, strict storage quotas,
@@ -125,7 +125,7 @@ export function AuthPage() {
 
         <div className="relative z-10 mt-10 pt-6 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
           <span>Allowed: {systemConfig.allowedTypes.join(', ')}</span>
-          <span>ABES Engineering College · CSE</span>
+          <span>Encrypted &amp; Tenant Isolated</span>
         </div>
       </div>
 

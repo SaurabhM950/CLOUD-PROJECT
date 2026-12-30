@@ -415,7 +415,7 @@ export function DashboardPage({ notify }) {
       </main>
 
       <footer className="border-t border-slate-200/70 bg-white/60 py-4 px-4 text-center text-xs text-slate-500">
-        CampusDrive · Cloud Hackathon 2026 (Problem 3) · Stateless PaaS · Cloud Object Storage ·{' '}
+        CampusDrive · Multi-Tenant Cloud File Vault ·{' '}
         {systemConfig.quotaMB} MB quota / {systemConfig.shareLinkExpiryMinutes}m share TTL /{' '}
         {systemConfig.maxVersionsKept} versions max
       </footer>
