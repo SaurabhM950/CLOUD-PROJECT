@@ -116,3 +116,13 @@ CREATE TABLE IF NOT EXISTS usage_snapshots (
 );
 
 CREATE INDEX IF NOT EXISTS idx_usage_snapshots_tenant_time ON usage_snapshots(tenant_id, recorded_at ASC);
+
+-- Defense-in-depth: enable RLS on all public tables so anon/public Data API cannot access them directly.
+ALTER TABLE tenants ENABLE ROW LEVEL SECURITY;
+ALTER TABLE users ENABLE ROW LEVEL SECURITY;
+ALTER TABLE blobs ENABLE ROW LEVEL SECURITY;
+ALTER TABLE files ENABLE ROW LEVEL SECURITY;
+ALTER TABLE file_versions ENABLE ROW LEVEL SECURITY;
+ALTER TABLE share_links ENABLE ROW LEVEL SECURITY;
+ALTER TABLE activity_logs ENABLE ROW LEVEL SECURITY;
+ALTER TABLE usage_snapshots ENABLE ROW LEVEL SECURITY;
